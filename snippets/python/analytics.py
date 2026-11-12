@@ -5,6 +5,8 @@ import os
 import sys
 import requests
 
+import utils.transport
+import utils.session
 def require_env(name):
     value = os.environ.get(name)
     if not value:
